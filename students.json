@@ -1,0 +1,20 @@
+[
+    {
+        "id": 101,
+        "name": "kavin",
+        "maths": 70,
+        "science": 80,
+        "avg": 75.0,
+        "grade": "B"
+    },
+
+    {
+        "id": 102,
+        "name": "kumar",
+        "maths": 40,
+        "science": 30,
+        "avg": 35.0,
+        "grade": "D"
+    }
+  
+]
